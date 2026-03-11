@@ -1,0 +1,570 @@
+[2026-02-05 15:45:51] === START UPDATE REQUEST ===
+--------------------------------------------------------------------------------
+[2026-02-05 15:45:51] Session ID
+lladokhgtb5oc08d66hfgfgmni
+--------------------------------------------------------------------------------
+[2026-02-05 15:45:51] Session data
+Array
+(
+    [user] => Array
+        (
+            [id] => 1
+            [username] => super.admin
+            [email] => super.admin@ssd.ma
+            [first_name] => Super
+            [last_name] => Admin
+            [role_code] => super_admin
+            [role_name] => Super Administrator
+            [role_level] => 100
+            [display_name] => Super Admin
+        )
+
+    [logged_in] => 1
+    [user_id] => 
+    [user_role] => 
+    [login_time] => 1770280720
+    [csrf_token] => 5765fcc61787712612c8382c1b6dbc8fcb752d11d035417471b3dcc43623bc6e
+    [created] => 1770280720
+)
+
+--------------------------------------------------------------------------------
+[2026-02-05 15:45:51] POST data
+Array
+(
+    [sequence_id] => 516
+    [user_id] => 0
+    [code_sequence] => S26-0002
+    [site_id] => 1
+    [client_id] => 2
+    [decortiqueur_id] => 2
+    [code_dcortiquer] => 4CC2566090988
+    [pds_fabrication] => 10000.0000
+    [pds_facturation] => 100000.0000
+    [encours_fabrication] => 1
+    [nature_arret] => 
+    [date_arret] => 
+    [heure_debut_arret] => 
+    [heure_fin_arret] => 
+    [duree_arret_heures] => 0
+    [duree_arret_minutes] => 0
+    [titre_ouvrage] => hello
+    [type_ouvrage] => naruto
+    [assemblage] => mizuka
+    [etat_sequence] => 10
+    [production_date] => 2026-02-05
+    [livraison_date] => 2026-02-06
+    [a_liver] => qqq
+    [point_date] => 2026-02-08
+    [numero_pesage] => 545465
+    [dossier_numro] => 655654
+    [code_chantier] => 4556465
+    [chantier] => 456454
+    [commentaire1] => bayby
+    [commentaire2] => nnnnsnsn
+)
+
+--------------------------------------------------------------------------------
+[2026-02-05 15:45:51] Auth check
+Array
+(
+    [isLoggedIn] => 1
+    [hasPermission] => 1
+    [userId] => not set
+)
+
+--------------------------------------------------------------------------------
+[2026-02-05 15:45:51] Database connection established
+--------------------------------------------------------------------------------
+[2026-02-05 15:45:51] Sequence found
+Array
+(
+    [sequence_id] => 516
+    [code_sequence] => S26-0002
+    [is_locked] => 0
+)
+
+--------------------------------------------------------------------------------
+[2026-02-05 15:45:51] New columns check
+Array
+(
+    [hasNewColumns] => 1
+)
+
+--------------------------------------------------------------------------------
+[2026-02-05 15:45:51] SQL Query
+UPDATE production_sequences SET 
+                site_id = :site_id,
+                client_id = :client_id,
+                decortiqueur_id = :decortiqueur_id,
+                titre_ouvrage = :titre_ouvrage,
+                type_ouvrage = :type_ouvrage,
+                assemblage = :assemblage,
+                production_date = :production_date,
+                livraison_date = :livraison_date,
+                point_date = :point_date,
+                pds_fabrication = :pds_fabrication,
+                pds_facturation = :pds_facturation,
+                etat_sequence = :etat_sequence,
+                a_liver = :a_liver,
+                numero_pesage = :numero_pesage,
+                dossier_numro = :dossier_numro,
+                code_chantier = :code_chantier,
+                chantier = :chantier,
+                code_dcortiquer = :code_dcortiquer,
+                encours_fabrication = :encours_fabrication,
+                commentaire1 = :commentaire1,
+                commentaire2 = :commentaire2,
+                sequence_arret = :sequence_arret,
+                nature_arret = :nature_arret,
+                date_arret = :date_arret,
+                heure_debut_arret = :heure_debut_arret,
+                heure_fin_arret = :heure_fin_arret,
+                duree_arret_heures = :duree_arret_heures,
+                duree_arret_minutes = :duree_arret_minutes,
+                duree_arret_total_minutes = :duree_arret_total_minutes,
+                updated_by = :updated_by,
+                updated_at = NOW()
+                WHERE sequence_id = :sequence_id
+--------------------------------------------------------------------------------
+[2026-02-05 15:45:51] SQL Parameters
+Array
+(
+    [:site_id] => 1
+    [:client_id] => 2
+    [:decortiqueur_id] => 2
+    [:titre_ouvrage] => hello
+    [:type_ouvrage] => naruto
+    [:assemblage] => mizuka
+    [:production_date] => 2026-02-05
+    [:livraison_date] => 2026-02-06
+    [:point_date] => 2026-02-08
+    [:pds_fabrication] => 10000
+    [:pds_facturation] => 100000
+    [:etat_sequence] => 10
+    [:a_liver] => qqq
+    [:numero_pesage] => 545465
+    [:dossier_numro] => 655654
+    [:code_chantier] => 4556465
+    [:chantier] => 456454
+    [:code_dcortiquer] => 4CC2566090988
+    [:encours_fabrication] => 1
+    [:commentaire1] => bayby
+    [:commentaire2] => nnnnsnsn
+    [:sequence_arret] => 0
+    [:nature_arret] => 
+    [:date_arret] => 
+    [:updated_by] => 0
+    [:sequence_id] => 516
+    [:heure_debut_arret] => 
+    [:heure_fin_arret] => 
+    [:duree_arret_heures] => 0
+    [:duree_arret_minutes] => 0
+    [:duree_arret_total_minutes] => 0
+)
+
+--------------------------------------------------------------------------------
+[2026-02-05 15:45:51] PDO Exception
+SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`ssd_enterprises_managements_database_v4`.`production_sequences`, CONSTRAINT `production_sequences_ibfk_5` FOREIGN KEY (`updated_by`) REFERENCES `users` (`id`) ON DELETE SET NULL)
+--------------------------------------------------------------------------------
+[2026-02-05 15:45:51] === END UPDATE REQUEST ===
+--------------------------------------------------------------------------------
+[2026-02-05 15:45:51] Response sent
+Array
+(
+    [success] => 
+    [message] => Database error occurred
+    [debug] => Array
+        (
+        )
+
+    [error] => SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`ssd_enterprises_managements_database_v4`.`production_sequences`, CONSTRAINT `production_sequences_ibfk_5` FOREIGN KEY (`updated_by`) REFERENCES `users` (`id`) ON DELETE SET NULL)
+    [error_info] => Array
+        (
+            [0] => 00000
+            [1] => 
+            [2] => 
+        )
+
+)
+
+--------------------------------------------------------------------------------
+[2026-02-05 15:45:53] === START UPDATE REQUEST ===
+--------------------------------------------------------------------------------
+[2026-02-05 15:45:53] Session ID
+lladokhgtb5oc08d66hfgfgmni
+--------------------------------------------------------------------------------
+[2026-02-05 15:45:53] Session data
+Array
+(
+    [user] => Array
+        (
+            [id] => 1
+            [username] => super.admin
+            [email] => super.admin@ssd.ma
+            [first_name] => Super
+            [last_name] => Admin
+            [role_code] => super_admin
+            [role_name] => Super Administrator
+            [role_level] => 100
+            [display_name] => Super Admin
+        )
+
+    [logged_in] => 1
+    [user_id] => 
+    [user_role] => 
+    [login_time] => 1770280720
+    [csrf_token] => 5765fcc61787712612c8382c1b6dbc8fcb752d11d035417471b3dcc43623bc6e
+    [created] => 1770280720
+)
+
+--------------------------------------------------------------------------------
+[2026-02-05 15:45:53] POST data
+Array
+(
+    [sequence_id] => 516
+    [user_id] => 0
+    [code_sequence] => S26-0002
+    [site_id] => 1
+    [client_id] => 2
+    [decortiqueur_id] => 2
+    [code_dcortiquer] => 4CC2566090988
+    [pds_fabrication] => 10000.0000
+    [pds_facturation] => 100000.0000
+    [encours_fabrication] => 1
+    [nature_arret] => 
+    [date_arret] => 
+    [heure_debut_arret] => 
+    [heure_fin_arret] => 
+    [duree_arret_heures] => 0
+    [duree_arret_minutes] => 0
+    [titre_ouvrage] => hello
+    [type_ouvrage] => naruto
+    [assemblage] => mizuka
+    [etat_sequence] => 10
+    [production_date] => 2026-02-05
+    [livraison_date] => 2026-02-06
+    [a_liver] => qqq
+    [point_date] => 2026-02-08
+    [numero_pesage] => 545465
+    [dossier_numro] => 655654
+    [code_chantier] => 4556465
+    [chantier] => 456454
+    [commentaire1] => bayby
+    [commentaire2] => nnnnsnsn
+)
+
+--------------------------------------------------------------------------------
+[2026-02-05 15:45:53] Auth check
+Array
+(
+    [isLoggedIn] => 1
+    [hasPermission] => 1
+    [userId] => not set
+)
+
+--------------------------------------------------------------------------------
+[2026-02-05 15:45:53] Database connection established
+--------------------------------------------------------------------------------
+[2026-02-05 15:45:53] Sequence found
+Array
+(
+    [sequence_id] => 516
+    [code_sequence] => S26-0002
+    [is_locked] => 0
+)
+
+--------------------------------------------------------------------------------
+[2026-02-05 15:45:53] New columns check
+Array
+(
+    [hasNewColumns] => 1
+)
+
+--------------------------------------------------------------------------------
+[2026-02-05 15:45:53] SQL Query
+UPDATE production_sequences SET 
+                site_id = :site_id,
+                client_id = :client_id,
+                decortiqueur_id = :decortiqueur_id,
+                titre_ouvrage = :titre_ouvrage,
+                type_ouvrage = :type_ouvrage,
+                assemblage = :assemblage,
+                production_date = :production_date,
+                livraison_date = :livraison_date,
+                point_date = :point_date,
+                pds_fabrication = :pds_fabrication,
+                pds_facturation = :pds_facturation,
+                etat_sequence = :etat_sequence,
+                a_liver = :a_liver,
+                numero_pesage = :numero_pesage,
+                dossier_numro = :dossier_numro,
+                code_chantier = :code_chantier,
+                chantier = :chantier,
+                code_dcortiquer = :code_dcortiquer,
+                encours_fabrication = :encours_fabrication,
+                commentaire1 = :commentaire1,
+                commentaire2 = :commentaire2,
+                sequence_arret = :sequence_arret,
+                nature_arret = :nature_arret,
+                date_arret = :date_arret,
+                heure_debut_arret = :heure_debut_arret,
+                heure_fin_arret = :heure_fin_arret,
+                duree_arret_heures = :duree_arret_heures,
+                duree_arret_minutes = :duree_arret_minutes,
+                duree_arret_total_minutes = :duree_arret_total_minutes,
+                updated_by = :updated_by,
+                updated_at = NOW()
+                WHERE sequence_id = :sequence_id
+--------------------------------------------------------------------------------
+[2026-02-05 15:45:53] SQL Parameters
+Array
+(
+    [:site_id] => 1
+    [:client_id] => 2
+    [:decortiqueur_id] => 2
+    [:titre_ouvrage] => hello
+    [:type_ouvrage] => naruto
+    [:assemblage] => mizuka
+    [:production_date] => 2026-02-05
+    [:livraison_date] => 2026-02-06
+    [:point_date] => 2026-02-08
+    [:pds_fabrication] => 10000
+    [:pds_facturation] => 100000
+    [:etat_sequence] => 10
+    [:a_liver] => qqq
+    [:numero_pesage] => 545465
+    [:dossier_numro] => 655654
+    [:code_chantier] => 4556465
+    [:chantier] => 456454
+    [:code_dcortiquer] => 4CC2566090988
+    [:encours_fabrication] => 1
+    [:commentaire1] => bayby
+    [:commentaire2] => nnnnsnsn
+    [:sequence_arret] => 0
+    [:nature_arret] => 
+    [:date_arret] => 
+    [:updated_by] => 0
+    [:sequence_id] => 516
+    [:heure_debut_arret] => 
+    [:heure_fin_arret] => 
+    [:duree_arret_heures] => 0
+    [:duree_arret_minutes] => 0
+    [:duree_arret_total_minutes] => 0
+)
+
+--------------------------------------------------------------------------------
+[2026-02-05 15:45:53] PDO Exception
+SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`ssd_enterprises_managements_database_v4`.`production_sequences`, CONSTRAINT `production_sequences_ibfk_5` FOREIGN KEY (`updated_by`) REFERENCES `users` (`id`) ON DELETE SET NULL)
+--------------------------------------------------------------------------------
+[2026-02-05 15:45:53] === END UPDATE REQUEST ===
+--------------------------------------------------------------------------------
+[2026-02-05 15:45:53] Response sent
+Array
+(
+    [success] => 
+    [message] => Database error occurred
+    [debug] => Array
+        (
+        )
+
+    [error] => SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`ssd_enterprises_managements_database_v4`.`production_sequences`, CONSTRAINT `production_sequences_ibfk_5` FOREIGN KEY (`updated_by`) REFERENCES `users` (`id`) ON DELETE SET NULL)
+    [error_info] => Array
+        (
+            [0] => 00000
+            [1] => 
+            [2] => 
+        )
+
+)
+
+--------------------------------------------------------------------------------
+[2026-02-05 15:45:56] === START UPDATE REQUEST ===
+--------------------------------------------------------------------------------
+[2026-02-05 15:45:56] Session ID
+lladokhgtb5oc08d66hfgfgmni
+--------------------------------------------------------------------------------
+[2026-02-05 15:45:56] Session data
+Array
+(
+    [user] => Array
+        (
+            [id] => 1
+            [username] => super.admin
+            [email] => super.admin@ssd.ma
+            [first_name] => Super
+            [last_name] => Admin
+            [role_code] => super_admin
+            [role_name] => Super Administrator
+            [role_level] => 100
+            [display_name] => Super Admin
+        )
+
+    [logged_in] => 1
+    [user_id] => 
+    [user_role] => 
+    [login_time] => 1770280720
+    [csrf_token] => 5765fcc61787712612c8382c1b6dbc8fcb752d11d035417471b3dcc43623bc6e
+    [created] => 1770280720
+)
+
+--------------------------------------------------------------------------------
+[2026-02-05 15:45:56] POST data
+Array
+(
+    [sequence_id] => 516
+    [user_id] => 0
+    [code_sequence] => S26-0002
+    [site_id] => 1
+    [client_id] => 2
+    [decortiqueur_id] => 2
+    [code_dcortiquer] => 4CC2566090988
+    [pds_fabrication] => 10000.0000
+    [pds_facturation] => 100000.0000
+    [encours_fabrication] => 1
+    [nature_arret] => 
+    [date_arret] => 
+    [heure_debut_arret] => 
+    [heure_fin_arret] => 
+    [duree_arret_heures] => 0
+    [duree_arret_minutes] => 0
+    [titre_ouvrage] => hello
+    [type_ouvrage] => naruto
+    [assemblage] => mizuka
+    [etat_sequence] => 10
+    [production_date] => 2026-02-05
+    [livraison_date] => 2026-02-06
+    [a_liver] => qqq
+    [point_date] => 2026-02-08
+    [numero_pesage] => 545465
+    [dossier_numro] => 655654
+    [code_chantier] => 4556465
+    [chantier] => 456454
+    [commentaire1] => bayby
+    [commentaire2] => nnnnsnsn
+)
+
+--------------------------------------------------------------------------------
+[2026-02-05 15:45:56] Auth check
+Array
+(
+    [isLoggedIn] => 1
+    [hasPermission] => 1
+    [userId] => not set
+)
+
+--------------------------------------------------------------------------------
+[2026-02-05 15:45:56] Database connection established
+--------------------------------------------------------------------------------
+[2026-02-05 15:45:56] Sequence found
+Array
+(
+    [sequence_id] => 516
+    [code_sequence] => S26-0002
+    [is_locked] => 0
+)
+
+--------------------------------------------------------------------------------
+[2026-02-05 15:45:56] New columns check
+Array
+(
+    [hasNewColumns] => 1
+)
+
+--------------------------------------------------------------------------------
+[2026-02-05 15:45:56] SQL Query
+UPDATE production_sequences SET 
+                site_id = :site_id,
+                client_id = :client_id,
+                decortiqueur_id = :decortiqueur_id,
+                titre_ouvrage = :titre_ouvrage,
+                type_ouvrage = :type_ouvrage,
+                assemblage = :assemblage,
+                production_date = :production_date,
+                livraison_date = :livraison_date,
+                point_date = :point_date,
+                pds_fabrication = :pds_fabrication,
+                pds_facturation = :pds_facturation,
+                etat_sequence = :etat_sequence,
+                a_liver = :a_liver,
+                numero_pesage = :numero_pesage,
+                dossier_numro = :dossier_numro,
+                code_chantier = :code_chantier,
+                chantier = :chantier,
+                code_dcortiquer = :code_dcortiquer,
+                encours_fabrication = :encours_fabrication,
+                commentaire1 = :commentaire1,
+                commentaire2 = :commentaire2,
+                sequence_arret = :sequence_arret,
+                nature_arret = :nature_arret,
+                date_arret = :date_arret,
+                heure_debut_arret = :heure_debut_arret,
+                heure_fin_arret = :heure_fin_arret,
+                duree_arret_heures = :duree_arret_heures,
+                duree_arret_minutes = :duree_arret_minutes,
+                duree_arret_total_minutes = :duree_arret_total_minutes,
+                updated_by = :updated_by,
+                updated_at = NOW()
+                WHERE sequence_id = :sequence_id
+--------------------------------------------------------------------------------
+[2026-02-05 15:45:56] SQL Parameters
+Array
+(
+    [:site_id] => 1
+    [:client_id] => 2
+    [:decortiqueur_id] => 2
+    [:titre_ouvrage] => hello
+    [:type_ouvrage] => naruto
+    [:assemblage] => mizuka
+    [:production_date] => 2026-02-05
+    [:livraison_date] => 2026-02-06
+    [:point_date] => 2026-02-08
+    [:pds_fabrication] => 10000
+    [:pds_facturation] => 100000
+    [:etat_sequence] => 10
+    [:a_liver] => qqq
+    [:numero_pesage] => 545465
+    [:dossier_numro] => 655654
+    [:code_chantier] => 4556465
+    [:chantier] => 456454
+    [:code_dcortiquer] => 4CC2566090988
+    [:encours_fabrication] => 1
+    [:commentaire1] => bayby
+    [:commentaire2] => nnnnsnsn
+    [:sequence_arret] => 0
+    [:nature_arret] => 
+    [:date_arret] => 
+    [:updated_by] => 0
+    [:sequence_id] => 516
+    [:heure_debut_arret] => 
+    [:heure_fin_arret] => 
+    [:duree_arret_heures] => 0
+    [:duree_arret_minutes] => 0
+    [:duree_arret_total_minutes] => 0
+)
+
+--------------------------------------------------------------------------------
+[2026-02-05 15:45:56] PDO Exception
+SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`ssd_enterprises_managements_database_v4`.`production_sequences`, CONSTRAINT `production_sequences_ibfk_5` FOREIGN KEY (`updated_by`) REFERENCES `users` (`id`) ON DELETE SET NULL)
+--------------------------------------------------------------------------------
+[2026-02-05 15:45:56] === END UPDATE REQUEST ===
+--------------------------------------------------------------------------------
+[2026-02-05 15:45:56] Response sent
+Array
+(
+    [success] => 
+    [message] => Database error occurred
+    [debug] => Array
+        (
+        )
+
+    [error] => SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`ssd_enterprises_managements_database_v4`.`production_sequences`, CONSTRAINT `production_sequences_ibfk_5` FOREIGN KEY (`updated_by`) REFERENCES `users` (`id`) ON DELETE SET NULL)
+    [error_info] => Array
+        (
+            [0] => 00000
+            [1] => 
+            [2] => 
+        )
+
+)
+
+--------------------------------------------------------------------------------

@@ -1,0 +1,799 @@
+[05-Feb-2026 15:31:22 Europe/Berlin] [2026-02-05 15:31:22] Update request received
+[05-Feb-2026 15:31:22 Europe/Berlin] Database connection successful
+[05-Feb-2026 15:31:22 Europe/Berlin] POST data received: Array
+(
+    [sequence_id] => 516
+    [user_id] => 0
+    [code_sequence] => S26-0002
+    [site_id] => 1
+    [client_id] => 2
+    [decortiqueur_id] => 2
+    [code_dcortiquer] => 4CC2566090988
+    [pds_fabrication] => 10000.0000
+    [pds_facturation] => 100000.0000
+    [encours_fabrication] => 1
+    [sequence_arret] => 1
+    [nature_arret] => luffy
+    [date_arret] => 2026-02-06
+    [heure_debut_arret] => 18:21
+    [heure_fin_arret] => 06:35
+    [duree_arret_heures] => 12
+    [duree_arret_minutes] => 14
+    [titre_ouvrage] => hello
+    [type_ouvrage] => naruto
+    [assemblage] => mizuka
+    [etat_sequence] => 10
+    [production_date] => 2026-02-05
+    [livraison_date] => 2026-02-06
+    [a_liver] => qqq
+    [point_date] => 2026-02-08
+    [numero_pesage] => 545465
+    [dossier_numro] => 655654
+    [code_chantier] => 4556465
+    [chantier] => 456454
+    [commentaire1] => bayby
+    [commentaire2] => nnnnsnsn
+)
+
+[05-Feb-2026 15:31:22 Europe/Berlin] New columns check: Found
+[05-Feb-2026 15:31:22 Europe/Berlin] Using new column structure
+[05-Feb-2026 15:31:22 Europe/Berlin] SQL Query: UPDATE production_sequences SET 
+                site_id = ?,
+                client_id = ?,
+                decortiqueur_id = ?,
+                titre_ouvrage = ?,
+                type_ouvrage = ?,
+                assemblage = ?,
+                production_date = ?,
+                livraison_date = ?,
+                point_date = ?,
+                pds_fabrication = ?,
+                pds_facturation = ?,
+                etat_sequence = ?,
+                a_liver = ?,
+                numero_pesage = ?,
+                dossier_numro = ?,
+                code_chantier = ?,
+                chantier = ?,
+                code_dcortiquer = ?,
+                encours_fabrication = ?,
+                commentaire1 = ?,
+                commentaire2 = ?,
+                sequence_arret = ?,
+                nature_arret = ?,
+                date_arret = ?,
+                heure_debut_arret = ?,
+                heure_fin_arret = ?,
+                duree_arret_heures = ?,
+                duree_arret_minutes = ?,
+                duree_arret_total_minutes = ?,
+                updated_by = ?,
+                updated_at = NOW()
+                WHERE sequence_id = ?
+[05-Feb-2026 15:31:22 Europe/Berlin] Parameters: Array
+(
+    [0] => 1
+    [1] => 2
+    [2] => 2
+    [3] => hello
+    [4] => naruto
+    [5] => mizuka
+    [6] => 2026-02-05
+    [7] => 2026-02-06
+    [8] => 2026-02-08
+    [9] => 10000
+    [10] => 100000
+    [11] => 10
+    [12] => qqq
+    [13] => 545465
+    [14] => 655654
+    [15] => 4556465
+    [16] => 456454
+    [17] => 4CC2566090988
+    [18] => 1
+    [19] => bayby
+    [20] => nnnnsnsn
+    [21] => 1
+    [22] => luffy
+    [23] => 2026-02-06
+    [24] => 18:21
+    [25] => 06:35
+    [26] => 12
+    [27] => 14
+    [28] => 734
+    [29] => 0
+    [30] => 516
+)
+
+[05-Feb-2026 15:31:22 Europe/Berlin] PDO Exception: SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`ssd_enterprises_managements_database_v4`.`production_sequences`, CONSTRAINT `production_sequences_ibfk_5` FOREIGN KEY (`updated_by`) REFERENCES `users` (`id`) ON DELETE SET NULL)
+[05-Feb-2026 15:31:22 Europe/Berlin] PDO Error Info: Array
+(
+    [0] => 00000
+    [1] => 
+    [2] => 
+)
+
+[05-Feb-2026 15:31:36 Europe/Berlin] [2026-02-05 15:31:36] Update request received
+[05-Feb-2026 15:31:36 Europe/Berlin] Database connection successful
+[05-Feb-2026 15:31:36 Europe/Berlin] POST data received: Array
+(
+    [sequence_id] => 516
+    [user_id] => 0
+    [code_sequence] => S26-0002
+    [site_id] => 1
+    [client_id] => 2
+    [decortiqueur_id] => 2
+    [code_dcortiquer] => 4CC2566090988
+    [pds_fabrication] => 10000.0000
+    [pds_facturation] => 100000.0000
+    [encours_fabrication] => 1
+    [nature_arret] => 
+    [date_arret] => 
+    [heure_debut_arret] => 
+    [heure_fin_arret] => 
+    [duree_arret_heures] => 0
+    [duree_arret_minutes] => 0
+    [titre_ouvrage] => hello
+    [type_ouvrage] => naruto
+    [assemblage] => mizuka
+    [etat_sequence] => 10
+    [production_date] => 2026-02-05
+    [livraison_date] => 2026-02-06
+    [a_liver] => qqq
+    [point_date] => 2026-02-08
+    [numero_pesage] => 545465
+    [dossier_numro] => 655654
+    [code_chantier] => 4556465
+    [chantier] => 456454
+    [commentaire1] => bayby
+    [commentaire2] => nnnnsnsn
+)
+
+[05-Feb-2026 15:31:36 Europe/Berlin] New columns check: Found
+[05-Feb-2026 15:31:36 Europe/Berlin] Using new column structure
+[05-Feb-2026 15:31:36 Europe/Berlin] SQL Query: UPDATE production_sequences SET 
+                site_id = ?,
+                client_id = ?,
+                decortiqueur_id = ?,
+                titre_ouvrage = ?,
+                type_ouvrage = ?,
+                assemblage = ?,
+                production_date = ?,
+                livraison_date = ?,
+                point_date = ?,
+                pds_fabrication = ?,
+                pds_facturation = ?,
+                etat_sequence = ?,
+                a_liver = ?,
+                numero_pesage = ?,
+                dossier_numro = ?,
+                code_chantier = ?,
+                chantier = ?,
+                code_dcortiquer = ?,
+                encours_fabrication = ?,
+                commentaire1 = ?,
+                commentaire2 = ?,
+                sequence_arret = ?,
+                nature_arret = ?,
+                date_arret = ?,
+                heure_debut_arret = ?,
+                heure_fin_arret = ?,
+                duree_arret_heures = ?,
+                duree_arret_minutes = ?,
+                duree_arret_total_minutes = ?,
+                updated_by = ?,
+                updated_at = NOW()
+                WHERE sequence_id = ?
+[05-Feb-2026 15:31:36 Europe/Berlin] Parameters: Array
+(
+    [0] => 1
+    [1] => 2
+    [2] => 2
+    [3] => hello
+    [4] => naruto
+    [5] => mizuka
+    [6] => 2026-02-05
+    [7] => 2026-02-06
+    [8] => 2026-02-08
+    [9] => 10000
+    [10] => 100000
+    [11] => 10
+    [12] => qqq
+    [13] => 545465
+    [14] => 655654
+    [15] => 4556465
+    [16] => 456454
+    [17] => 4CC2566090988
+    [18] => 1
+    [19] => bayby
+    [20] => nnnnsnsn
+    [21] => 0
+    [22] => 
+    [23] => 
+    [24] => 
+    [25] => 
+    [26] => 0
+    [27] => 0
+    [28] => 0
+    [29] => 0
+    [30] => 516
+)
+
+[05-Feb-2026 15:31:36 Europe/Berlin] PDO Exception: SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`ssd_enterprises_managements_database_v4`.`production_sequences`, CONSTRAINT `production_sequences_ibfk_5` FOREIGN KEY (`updated_by`) REFERENCES `users` (`id`) ON DELETE SET NULL)
+[05-Feb-2026 15:31:36 Europe/Berlin] PDO Error Info: Array
+(
+    [0] => 00000
+    [1] => 
+    [2] => 
+)
+
+[05-Feb-2026 15:31:37 Europe/Berlin] [2026-02-05 15:31:37] Update request received
+[05-Feb-2026 15:31:37 Europe/Berlin] Database connection successful
+[05-Feb-2026 15:31:37 Europe/Berlin] POST data received: Array
+(
+    [sequence_id] => 516
+    [user_id] => 0
+    [code_sequence] => S26-0002
+    [site_id] => 1
+    [client_id] => 2
+    [decortiqueur_id] => 2
+    [code_dcortiquer] => 4CC2566090988
+    [pds_fabrication] => 10000.0000
+    [pds_facturation] => 100000.0000
+    [encours_fabrication] => 1
+    [nature_arret] => 
+    [date_arret] => 
+    [heure_debut_arret] => 
+    [heure_fin_arret] => 
+    [duree_arret_heures] => 0
+    [duree_arret_minutes] => 0
+    [titre_ouvrage] => hello
+    [type_ouvrage] => naruto
+    [assemblage] => mizuka
+    [etat_sequence] => 10
+    [production_date] => 2026-02-05
+    [livraison_date] => 2026-02-06
+    [a_liver] => qqq
+    [point_date] => 2026-02-08
+    [numero_pesage] => 545465
+    [dossier_numro] => 655654
+    [code_chantier] => 4556465
+    [chantier] => 456454
+    [commentaire1] => bayby
+    [commentaire2] => nnnnsnsn
+)
+
+[05-Feb-2026 15:31:37 Europe/Berlin] New columns check: Found
+[05-Feb-2026 15:31:37 Europe/Berlin] Using new column structure
+[05-Feb-2026 15:31:37 Europe/Berlin] SQL Query: UPDATE production_sequences SET 
+                site_id = ?,
+                client_id = ?,
+                decortiqueur_id = ?,
+                titre_ouvrage = ?,
+                type_ouvrage = ?,
+                assemblage = ?,
+                production_date = ?,
+                livraison_date = ?,
+                point_date = ?,
+                pds_fabrication = ?,
+                pds_facturation = ?,
+                etat_sequence = ?,
+                a_liver = ?,
+                numero_pesage = ?,
+                dossier_numro = ?,
+                code_chantier = ?,
+                chantier = ?,
+                code_dcortiquer = ?,
+                encours_fabrication = ?,
+                commentaire1 = ?,
+                commentaire2 = ?,
+                sequence_arret = ?,
+                nature_arret = ?,
+                date_arret = ?,
+                heure_debut_arret = ?,
+                heure_fin_arret = ?,
+                duree_arret_heures = ?,
+                duree_arret_minutes = ?,
+                duree_arret_total_minutes = ?,
+                updated_by = ?,
+                updated_at = NOW()
+                WHERE sequence_id = ?
+[05-Feb-2026 15:31:37 Europe/Berlin] Parameters: Array
+(
+    [0] => 1
+    [1] => 2
+    [2] => 2
+    [3] => hello
+    [4] => naruto
+    [5] => mizuka
+    [6] => 2026-02-05
+    [7] => 2026-02-06
+    [8] => 2026-02-08
+    [9] => 10000
+    [10] => 100000
+    [11] => 10
+    [12] => qqq
+    [13] => 545465
+    [14] => 655654
+    [15] => 4556465
+    [16] => 456454
+    [17] => 4CC2566090988
+    [18] => 1
+    [19] => bayby
+    [20] => nnnnsnsn
+    [21] => 0
+    [22] => 
+    [23] => 
+    [24] => 
+    [25] => 
+    [26] => 0
+    [27] => 0
+    [28] => 0
+    [29] => 0
+    [30] => 516
+)
+
+[05-Feb-2026 15:31:37 Europe/Berlin] PDO Exception: SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`ssd_enterprises_managements_database_v4`.`production_sequences`, CONSTRAINT `production_sequences_ibfk_5` FOREIGN KEY (`updated_by`) REFERENCES `users` (`id`) ON DELETE SET NULL)
+[05-Feb-2026 15:31:37 Europe/Berlin] PDO Error Info: Array
+(
+    [0] => 00000
+    [1] => 
+    [2] => 
+)
+
+[05-Feb-2026 15:31:43 Europe/Berlin] [2026-02-05 15:31:43] Update request received
+[05-Feb-2026 15:31:43 Europe/Berlin] Database connection successful
+[05-Feb-2026 15:31:43 Europe/Berlin] POST data received: Array
+(
+    [sequence_id] => 516
+    [user_id] => 0
+    [code_sequence] => S26-0002
+    [site_id] => 1
+    [client_id] => 2
+    [decortiqueur_id] => 2
+    [code_dcortiquer] => 4CC2566090988
+    [pds_fabrication] => 10000.0000
+    [pds_facturation] => 100000.0000
+    [encours_fabrication] => 1
+    [nature_arret] => 
+    [date_arret] => 
+    [heure_debut_arret] => 
+    [heure_fin_arret] => 
+    [duree_arret_heures] => 0
+    [duree_arret_minutes] => 0
+    [titre_ouvrage] => hello
+    [type_ouvrage] => naruto
+    [assemblage] => mizuka
+    [etat_sequence] => 10
+    [production_date] => 2026-02-05
+    [livraison_date] => 2026-02-06
+    [a_liver] => qqq
+    [point_date] => 2026-02-08
+    [numero_pesage] => 545465
+    [dossier_numro] => 655654
+    [code_chantier] => 4556465
+    [chantier] => 456454
+    [commentaire1] => bayby
+    [commentaire2] => nnnnsnsn
+)
+
+[05-Feb-2026 15:31:43 Europe/Berlin] New columns check: Found
+[05-Feb-2026 15:31:43 Europe/Berlin] Using new column structure
+[05-Feb-2026 15:31:43 Europe/Berlin] SQL Query: UPDATE production_sequences SET 
+                site_id = ?,
+                client_id = ?,
+                decortiqueur_id = ?,
+                titre_ouvrage = ?,
+                type_ouvrage = ?,
+                assemblage = ?,
+                production_date = ?,
+                livraison_date = ?,
+                point_date = ?,
+                pds_fabrication = ?,
+                pds_facturation = ?,
+                etat_sequence = ?,
+                a_liver = ?,
+                numero_pesage = ?,
+                dossier_numro = ?,
+                code_chantier = ?,
+                chantier = ?,
+                code_dcortiquer = ?,
+                encours_fabrication = ?,
+                commentaire1 = ?,
+                commentaire2 = ?,
+                sequence_arret = ?,
+                nature_arret = ?,
+                date_arret = ?,
+                heure_debut_arret = ?,
+                heure_fin_arret = ?,
+                duree_arret_heures = ?,
+                duree_arret_minutes = ?,
+                duree_arret_total_minutes = ?,
+                updated_by = ?,
+                updated_at = NOW()
+                WHERE sequence_id = ?
+[05-Feb-2026 15:31:43 Europe/Berlin] Parameters: Array
+(
+    [0] => 1
+    [1] => 2
+    [2] => 2
+    [3] => hello
+    [4] => naruto
+    [5] => mizuka
+    [6] => 2026-02-05
+    [7] => 2026-02-06
+    [8] => 2026-02-08
+    [9] => 10000
+    [10] => 100000
+    [11] => 10
+    [12] => qqq
+    [13] => 545465
+    [14] => 655654
+    [15] => 4556465
+    [16] => 456454
+    [17] => 4CC2566090988
+    [18] => 1
+    [19] => bayby
+    [20] => nnnnsnsn
+    [21] => 0
+    [22] => 
+    [23] => 
+    [24] => 
+    [25] => 
+    [26] => 0
+    [27] => 0
+    [28] => 0
+    [29] => 0
+    [30] => 516
+)
+
+[05-Feb-2026 15:31:43 Europe/Berlin] PDO Exception: SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`ssd_enterprises_managements_database_v4`.`production_sequences`, CONSTRAINT `production_sequences_ibfk_5` FOREIGN KEY (`updated_by`) REFERENCES `users` (`id`) ON DELETE SET NULL)
+[05-Feb-2026 15:31:43 Europe/Berlin] PDO Error Info: Array
+(
+    [0] => 00000
+    [1] => 
+    [2] => 
+)
+
+[05-Feb-2026 15:32:01 Europe/Berlin] [2026-02-05 15:32:01] Update request received
+[05-Feb-2026 15:32:01 Europe/Berlin] Database connection successful
+[05-Feb-2026 15:32:01 Europe/Berlin] POST data received: Array
+(
+    [sequence_id] => 516
+    [user_id] => 0
+    [code_sequence] => S26-0002
+    [site_id] => 1
+    [client_id] => 2
+    [decortiqueur_id] => 2
+    [code_dcortiquer] => 4CC2566090988
+    [pds_fabrication] => 10000.0000
+    [pds_facturation] => 100000.0000
+    [encours_fabrication] => 1
+    [nature_arret] => 
+    [date_arret] => 
+    [heure_debut_arret] => 
+    [heure_fin_arret] => 
+    [duree_arret_heures] => 0
+    [duree_arret_minutes] => 0
+    [titre_ouvrage] => hello
+    [type_ouvrage] => naruto
+    [assemblage] => mizuka
+    [etat_sequence] => 10
+    [production_date] => 2026-02-05
+    [livraison_date] => 2026-02-06
+    [a_liver] => qqq
+    [point_date] => 2026-02-08
+    [numero_pesage] => 545465
+    [dossier_numro] => 655654
+    [code_chantier] => 4556465
+    [chantier] => 456454
+    [commentaire1] => bayby
+    [commentaire2] => nnnnsnsn
+)
+
+[05-Feb-2026 15:32:01 Europe/Berlin] New columns check: Found
+[05-Feb-2026 15:32:01 Europe/Berlin] Using new column structure
+[05-Feb-2026 15:32:01 Europe/Berlin] SQL Query: UPDATE production_sequences SET 
+                site_id = ?,
+                client_id = ?,
+                decortiqueur_id = ?,
+                titre_ouvrage = ?,
+                type_ouvrage = ?,
+                assemblage = ?,
+                production_date = ?,
+                livraison_date = ?,
+                point_date = ?,
+                pds_fabrication = ?,
+                pds_facturation = ?,
+                etat_sequence = ?,
+                a_liver = ?,
+                numero_pesage = ?,
+                dossier_numro = ?,
+                code_chantier = ?,
+                chantier = ?,
+                code_dcortiquer = ?,
+                encours_fabrication = ?,
+                commentaire1 = ?,
+                commentaire2 = ?,
+                sequence_arret = ?,
+                nature_arret = ?,
+                date_arret = ?,
+                heure_debut_arret = ?,
+                heure_fin_arret = ?,
+                duree_arret_heures = ?,
+                duree_arret_minutes = ?,
+                duree_arret_total_minutes = ?,
+                updated_by = ?,
+                updated_at = NOW()
+                WHERE sequence_id = ?
+[05-Feb-2026 15:32:01 Europe/Berlin] Parameters: Array
+(
+    [0] => 1
+    [1] => 2
+    [2] => 2
+    [3] => hello
+    [4] => naruto
+    [5] => mizuka
+    [6] => 2026-02-05
+    [7] => 2026-02-06
+    [8] => 2026-02-08
+    [9] => 10000
+    [10] => 100000
+    [11] => 10
+    [12] => qqq
+    [13] => 545465
+    [14] => 655654
+    [15] => 4556465
+    [16] => 456454
+    [17] => 4CC2566090988
+    [18] => 1
+    [19] => bayby
+    [20] => nnnnsnsn
+    [21] => 0
+    [22] => 
+    [23] => 
+    [24] => 
+    [25] => 
+    [26] => 0
+    [27] => 0
+    [28] => 0
+    [29] => 0
+    [30] => 516
+)
+
+[05-Feb-2026 15:32:01 Europe/Berlin] PDO Exception: SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`ssd_enterprises_managements_database_v4`.`production_sequences`, CONSTRAINT `production_sequences_ibfk_5` FOREIGN KEY (`updated_by`) REFERENCES `users` (`id`) ON DELETE SET NULL)
+[05-Feb-2026 15:32:01 Europe/Berlin] PDO Error Info: Array
+(
+    [0] => 00000
+    [1] => 
+    [2] => 
+)
+
+[05-Feb-2026 15:32:54 Europe/Berlin] [2026-02-05 15:32:54] Update request received
+[05-Feb-2026 15:32:54 Europe/Berlin] Database connection successful
+[05-Feb-2026 15:32:54 Europe/Berlin] POST data received: Array
+(
+    [sequence_id] => 516
+    [user_id] => 0
+    [code_sequence] => S26-0002
+    [site_id] => 1
+    [client_id] => 2
+    [decortiqueur_id] => 2
+    [code_dcortiquer] => 4CC2566090988
+    [pds_fabrication] => 10000.0000
+    [pds_facturation] => 100000.0000
+    [encours_fabrication] => 1
+    [nature_arret] => 
+    [date_arret] => 
+    [heure_debut_arret] => 
+    [heure_fin_arret] => 
+    [duree_arret_heures] => 0
+    [duree_arret_minutes] => 0
+    [titre_ouvrage] => hello
+    [type_ouvrage] => naruto
+    [assemblage] => mizuka
+    [etat_sequence] => 10
+    [production_date] => 2026-02-05
+    [livraison_date] => 2026-02-06
+    [a_liver] => qqq
+    [point_date] => 2026-02-08
+    [numero_pesage] => 545465
+    [dossier_numro] => 655654
+    [code_chantier] => 4556465
+    [chantier] => 456454
+    [commentaire1] => bayby
+    [commentaire2] => nnnnsnsn
+)
+
+[05-Feb-2026 15:32:54 Europe/Berlin] New columns check: Found
+[05-Feb-2026 15:32:54 Europe/Berlin] Using new column structure
+[05-Feb-2026 15:32:54 Europe/Berlin] SQL Query: UPDATE production_sequences SET 
+                site_id = ?,
+                client_id = ?,
+                decortiqueur_id = ?,
+                titre_ouvrage = ?,
+                type_ouvrage = ?,
+                assemblage = ?,
+                production_date = ?,
+                livraison_date = ?,
+                point_date = ?,
+                pds_fabrication = ?,
+                pds_facturation = ?,
+                etat_sequence = ?,
+                a_liver = ?,
+                numero_pesage = ?,
+                dossier_numro = ?,
+                code_chantier = ?,
+                chantier = ?,
+                code_dcortiquer = ?,
+                encours_fabrication = ?,
+                commentaire1 = ?,
+                commentaire2 = ?,
+                sequence_arret = ?,
+                nature_arret = ?,
+                date_arret = ?,
+                heure_debut_arret = ?,
+                heure_fin_arret = ?,
+                duree_arret_heures = ?,
+                duree_arret_minutes = ?,
+                duree_arret_total_minutes = ?,
+                updated_by = ?,
+                updated_at = NOW()
+                WHERE sequence_id = ?
+[05-Feb-2026 15:32:54 Europe/Berlin] Parameters: Array
+(
+    [0] => 1
+    [1] => 2
+    [2] => 2
+    [3] => hello
+    [4] => naruto
+    [5] => mizuka
+    [6] => 2026-02-05
+    [7] => 2026-02-06
+    [8] => 2026-02-08
+    [9] => 10000
+    [10] => 100000
+    [11] => 10
+    [12] => qqq
+    [13] => 545465
+    [14] => 655654
+    [15] => 4556465
+    [16] => 456454
+    [17] => 4CC2566090988
+    [18] => 1
+    [19] => bayby
+    [20] => nnnnsnsn
+    [21] => 0
+    [22] => 
+    [23] => 
+    [24] => 
+    [25] => 
+    [26] => 0
+    [27] => 0
+    [28] => 0
+    [29] => 0
+    [30] => 516
+)
+
+[05-Feb-2026 15:32:54 Europe/Berlin] PDO Exception: SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`ssd_enterprises_managements_database_v4`.`production_sequences`, CONSTRAINT `production_sequences_ibfk_5` FOREIGN KEY (`updated_by`) REFERENCES `users` (`id`) ON DELETE SET NULL)
+[05-Feb-2026 15:32:54 Europe/Berlin] PDO Error Info: Array
+(
+    [0] => 00000
+    [1] => 
+    [2] => 
+)
+
+[05-Feb-2026 15:32:55 Europe/Berlin] [2026-02-05 15:32:55] Update request received
+[05-Feb-2026 15:32:55 Europe/Berlin] Database connection successful
+[05-Feb-2026 15:32:55 Europe/Berlin] POST data received: Array
+(
+    [sequence_id] => 516
+    [user_id] => 0
+    [code_sequence] => S26-0002
+    [site_id] => 1
+    [client_id] => 2
+    [decortiqueur_id] => 2
+    [code_dcortiquer] => 4CC2566090988
+    [pds_fabrication] => 10000.0000
+    [pds_facturation] => 100000.0000
+    [encours_fabrication] => 1
+    [nature_arret] => 
+    [date_arret] => 
+    [heure_debut_arret] => 
+    [heure_fin_arret] => 
+    [duree_arret_heures] => 0
+    [duree_arret_minutes] => 0
+    [titre_ouvrage] => hello
+    [type_ouvrage] => naruto
+    [assemblage] => mizuka
+    [etat_sequence] => 10
+    [production_date] => 2026-02-05
+    [livraison_date] => 2026-02-06
+    [a_liver] => qqq
+    [point_date] => 2026-02-08
+    [numero_pesage] => 545465
+    [dossier_numro] => 655654
+    [code_chantier] => 4556465
+    [chantier] => 456454
+    [commentaire1] => bayby
+    [commentaire2] => nnnnsnsn
+)
+
+[05-Feb-2026 15:32:55 Europe/Berlin] New columns check: Found
+[05-Feb-2026 15:32:55 Europe/Berlin] Using new column structure
+[05-Feb-2026 15:32:55 Europe/Berlin] SQL Query: UPDATE production_sequences SET 
+                site_id = ?,
+                client_id = ?,
+                decortiqueur_id = ?,
+                titre_ouvrage = ?,
+                type_ouvrage = ?,
+                assemblage = ?,
+                production_date = ?,
+                livraison_date = ?,
+                point_date = ?,
+                pds_fabrication = ?,
+                pds_facturation = ?,
+                etat_sequence = ?,
+                a_liver = ?,
+                numero_pesage = ?,
+                dossier_numro = ?,
+                code_chantier = ?,
+                chantier = ?,
+                code_dcortiquer = ?,
+                encours_fabrication = ?,
+                commentaire1 = ?,
+                commentaire2 = ?,
+                sequence_arret = ?,
+                nature_arret = ?,
+                date_arret = ?,
+                heure_debut_arret = ?,
+                heure_fin_arret = ?,
+                duree_arret_heures = ?,
+                duree_arret_minutes = ?,
+                duree_arret_total_minutes = ?,
+                updated_by = ?,
+                updated_at = NOW()
+                WHERE sequence_id = ?
+[05-Feb-2026 15:32:55 Europe/Berlin] Parameters: Array
+(
+    [0] => 1
+    [1] => 2
+    [2] => 2
+    [3] => hello
+    [4] => naruto
+    [5] => mizuka
+    [6] => 2026-02-05
+    [7] => 2026-02-06
+    [8] => 2026-02-08
+    [9] => 10000
+    [10] => 100000
+    [11] => 10
+    [12] => qqq
+    [13] => 545465
+    [14] => 655654
+    [15] => 4556465
+    [16] => 456454
+    [17] => 4CC2566090988
+    [18] => 1
+    [19] => bayby
+    [20] => nnnnsnsn
+    [21] => 0
+    [22] => 
+    [23] => 
+    [24] => 
+    [25] => 
+    [26] => 0
+    [27] => 0
+    [28] => 0
+    [29] => 0
+    [30] => 516
+)
+
+[05-Feb-2026 15:32:55 Europe/Berlin] PDO Exception: SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`ssd_enterprises_managements_database_v4`.`production_sequences`, CONSTRAINT `production_sequences_ibfk_5` FOREIGN KEY (`updated_by`) REFERENCES `users` (`id`) ON DELETE SET NULL)
+[05-Feb-2026 15:32:55 Europe/Berlin] PDO Error Info: Array
+(
+    [0] => 00000
+    [1] => 
+    [2] => 
+)
+

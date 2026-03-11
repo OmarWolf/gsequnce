@@ -1,0 +1,4 @@
+[11-Feb-2026 10:42:50 Europe/Berlin] Edit sequence - No user session, redirecting to login
+[11-Feb-2026 10:42:55 Europe/Berlin] Edit sequence - No user session, redirecting to login
+[11-Feb-2026 10:43:20 Europe/Berlin] PHP Warning:  Undefined array key "user_id" in C:\xampp\htdocs\myproducts\ofisocodam\work4.0\11\public\edit-sequence.php on line 105
+[11-Feb-2026 10:43:20 Europe/Berlin] PHP Warning:  Undefined array key "username" in C:\xampp\htdocs\myproducts\ofisocodam\work4.0\11\public\edit-sequence.php on line 106
